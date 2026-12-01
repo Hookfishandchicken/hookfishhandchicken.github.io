@@ -1,17 +1,6 @@
 {
   "games": [
     {
-      "date": "2026-12-01T01:15Z",
-      "home": {
-        "name": "Tampa Bay Buccaneers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-      },
-      "away": {
-        "name": "Carolina Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
-      }
-    },
-    {
       "date": "2026-12-04T01:15Z",
       "home": {
         "name": "Los Angeles Rams",
@@ -1178,5 +1167,5 @@
       }
     }
   ],
-  "updated": "2026-11-30T07:33:18.572092+00:00"
+  "updated": "2026-12-01T01:37:37.980731+00:00"
 }
