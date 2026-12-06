@@ -1,83 +1,6 @@
 {
   "games": [
     {
-      "date": "2026-12-06T18:00Z",
-      "home": {
-        "name": "Atlanta Falcons",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
-      },
-      "away": {
-        "name": "Detroit Lions",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
-      }
-    },
-    {
-      "date": "2026-12-06T18:00Z",
-      "home": {
-        "name": "Chicago Bears",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-      },
-      "away": {
-        "name": "Jacksonville Jaguars",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
-      }
-    },
-    {
-      "date": "2026-12-06T18:00Z",
-      "home": {
-        "name": "Cleveland Browns",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
-      },
-      "away": {
-        "name": "Cincinnati Bengals",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-      }
-    },
-    {
-      "date": "2026-12-06T18:00Z",
-      "home": {
-        "name": "Tennessee Titans",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
-      },
-      "away": {
-        "name": "Washington Commanders",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
-      }
-    },
-    {
-      "date": "2026-12-06T18:00Z",
-      "home": {
-        "name": "New Orleans Saints",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-      },
-      "away": {
-        "name": "Green Bay Packers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
-      }
-    },
-    {
-      "date": "2026-12-06T18:00Z",
-      "home": {
-        "name": "New York Giants",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
-      },
-      "away": {
-        "name": "San Francisco 49ers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
-      }
-    },
-    {
-      "date": "2026-12-06T18:00Z",
-      "home": {
-        "name": "Tampa Bay Buccaneers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-      },
-      "away": {
-        "name": "Los Angeles Chargers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-      }
-    },
-    {
       "date": "2026-12-06T21:05Z",
       "home": {
         "name": "Denver Broncos",
@@ -1156,5 +1079,5 @@
       }
     }
   ],
-  "updated": "2026-12-06T06:54:49.066270+00:00"
+  "updated": "2026-12-06T20:12:59.373669+00:00"
 }
